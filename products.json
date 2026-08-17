@@ -1,0 +1,573 @@
+{
+  "_meta": {
+    "note": "Re-verified against dors.com.sg by direct HTTP fetch on 2026-07-29. Prices/images/variantIds are LIVE values and may drift. Colors/silhouettes derived from the real product photos (downloaded and visually inspected).",
+    "structure": "Each category holds separate female/male SKU sets (4 each) plus a per-gender brand label. The outfit builder shows only the set matching the chosen base figure, so male avatars never see dresses or skirts.",
+    "genderNotes": {
+      "top": "SABRINAGOH is a womenswear label — the female Top set now includes an actual top (Albie Oversize Shirt) alongside three dresses. The male Top set uses GRAYE (DORS's menswear brand), as the brief requested.",
+      "bag": "TOW TOW stocks only 6 bags total and they are essentially unisex, so covering 4 female + 4 male means 2 bags (Jar Tote, Basket 3.0) appear in both lists rather than inventing SKUs that don't exist. The split is curatorial, not a claim the bags are gendered.",
+      "jewellery": "This category is MULTI-SELECT (see 'multi': true) — the user can wear several pieces at once. EMBRACE is women-leaning; the male set is its most gender-neutral pieces (cuff on the wrist, ring on the hand, brooch as a lapel pin, and a unisex pendant necklace).",
+      "extra": "Female Extra = PHOTO PHACTORY skirts (render as a bottom layer). Male Extra = PHOTO PHACTORY travel pouches (render as a held accessory, so they don't conflict with the GRAYE top)."
+    },
+    "shoeCategory": "Not found on DORS. Shoe slot dropped as instructed.",
+    "priceCorrections": "Photo Phactory prices in the original brief were stale; live values are used here."
+  },
+  "categories": [
+    {
+      "id": "top",
+      "label": "Top",
+      "brands": { "female": "SABRINAGOH", "male": "GRAYE" },
+      "items": {
+        "female": [
+          {
+            "id": "rocha-tier-dress",
+            "name": "Rocha Tier Dress",
+            "price": 189,
+            "productUrl": "https://dors.com.sg/collections/sabrina-goh/products/sabrinagoh-rocha-tier-dress",
+            "image": "https://dors.com.sg/cdn/shop/files/c849cc1e-90e1-4412-9f09-a6875b14a773.png?width=600",
+            "variantId": "50228941783279",
+            "silhouette": "sleeveless knit bodice, tiered voluminous midi skirt",
+            "sleeve": "none",
+            "primaryColor": "#1c1c1c",
+            "material": "knit + cotton"
+          },
+          {
+            "id": "callea-shirt-dress",
+            "name": "Callea Shirt Dress",
+            "price": 229,
+            "productUrl": "https://dors.com.sg/collections/sabrina-goh/products/sabrinagoh-callea-shirt-dress",
+            "image": "https://dors.com.sg/cdn/shop/files/24082D1CalleaShirtDress2_1.png?width=600",
+            "variantId": "49725416210671",
+            "silhouette": "collared button-down shirt dress, side pockets",
+            "sleeve": "short",
+            "primaryColor": "#f5f1e8",
+            "material": "organic cotton"
+          },
+          {
+            "id": "yoshi-knit-dress",
+            "name": "Yoshi Knit Dress",
+            "price": 199,
+            "productUrl": "https://dors.com.sg/collections/sabrina-goh/products/sabrinagoh-yoshi-knit-dress",
+            "image": "https://dors.com.sg/cdn/shop/files/2bf1afcc-dac4-418b-9658-851046397406.jpg?width=600",
+            "variantId": "49725415391471",
+            "silhouette": "fitted knit dress, draped gather, V-neckline",
+            "sleeve": "short",
+            "primaryColor": "#f2e28a",
+            "material": "knit"
+          },
+          {
+            "id": "albie-oversize-shirt",
+            "name": "Albie Oversize Shirt",
+            "price": 179,
+            "productUrl": "https://dors.com.sg/collections/sabrina-goh/products/sabrinagoh-albie-oversize-shirt",
+            "image": "https://dors.com.sg/cdn/shop/files/f70e293f-ae37-47e6-9270-b7cc32c5695f.png?width=600",
+            "variantId": "50165863612655",
+            "silhouette": "oversized boxy shirt, iris floral print",
+            "sleeve": "long",
+            "primaryColor": "#15151a",
+            "accentColor": "#2f6fe0",
+            "material": "Tencel blend",
+            "note": "A womenswear TOP (not a dress) from SABRINAGOH, added per request."
+          },
+          {
+            "id": "nikita-dress",
+            "name": "Nikita Dress",
+            "price": 169,
+            "productUrl": "https://dors.com.sg/collections/sabrina-goh/products/sabrinagoh-nikita-dress",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/d873537f-48f1-44e9-bc2b-dacf967bb3c8.jpg?width=600",
+            "variantId": "50276170432751",
+            "silhouette": "fitted midi dress, V-neckline, tie detail",
+            "sleeve": "none",
+            "primaryColor": "#2a2a3a",
+            "material": "woven"
+          },
+          {
+            "id": "elias-pleat-top",
+            "name": "Elias Pleat Top",
+            "price": 159,
+            "productUrl": "https://dors.com.sg/collections/sabrina-goh/products/sabrinagoh-elias-pleat-top",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/777b9069-9ba2-4d2a-b478-7cf1d0e7a397.jpg?width=600",
+            "variantId": "50502009716975",
+            "silhouette": "relaxed pleat-front top, boxy silhouette",
+            "sleeve": "short",
+            "primaryColor": "#f5f3ee",
+            "material": "cotton blend"
+          }
+        ],
+        "male": [
+          {
+            "id": "graye-wool-tee-black",
+            "name": "Ultra-Soft Wool Tee (Black)",
+            "price": 89,
+            "productUrl": "https://dors.com.sg/collections/graye/products/graye-ultra-soft-wool-tee-black",
+            "image": "https://dors.com.sg/cdn/shop/files/dfc6c37d-d5c5-4509-8141-c43d8d2c3a3e.jpg?width=600",
+            "variantId": "48704880312559",
+            "silhouette": "fitted crew-neck tee",
+            "sleeve": "short",
+            "primaryColor": "#1c1c1c",
+            "material": "merino wool blend"
+          },
+          {
+            "id": "graye-fluid-knot-shirt",
+            "name": "Fluid Knot Shirt (Black)",
+            "price": 179,
+            "productUrl": "https://dors.com.sg/collections/graye/products/graye-fluid-knot-shirt-black",
+            "image": "https://dors.com.sg/cdn/shop/files/6bc70609-8dbe-4100-999f-e93cdf426050.jpg?width=600",
+            "variantId": "48704877527279",
+            "silhouette": "relaxed boxy button shirt, concealed placket",
+            "sleeve": "long",
+            "primaryColor": "#191919",
+            "material": "lyocell-linen blend"
+          },
+          {
+            "id": "graye-quarter-zip-white",
+            "name": "Quarter Zip Pullover (White)",
+            "price": 179,
+            "productUrl": "https://dors.com.sg/collections/graye/products/graye-quarter-zip-pullover-white",
+            "image": "https://dors.com.sg/cdn/shop/files/e85218fc-f7b2-485e-ac01-6f50387ec12c.jpg?width=600",
+            "variantId": "49636903289071",
+            "silhouette": "quarter-zip pullover, convertible collar",
+            "sleeve": "long",
+            "primaryColor": "#f0ece3",
+            "material": "cotton blend"
+          },
+          {
+            "id": "graye-cross-placket-shirt",
+            "name": "Cross Placket Shirt",
+            "price": 149,
+            "productUrl": "https://dors.com.sg/collections/graye/products/graye-cross-placket-shirt",
+            "image": "https://dors.com.sg/cdn/shop/files/96ffe313-7763-4c0c-9f55-80f8001233f0.jpg?width=600",
+            "variantId": "47838602658031",
+            "silhouette": "relaxed cross-placket shirt",
+            "sleeve": "long",
+            "primaryColor": "#f0ece3",
+            "material": "cotton"
+          },
+          {
+            "id": "graye-cupro-signature-tee-blue",
+            "name": "Cupro Signature Tee (Court Blue)",
+            "price": 65,
+            "productUrl": "https://dors.com.sg/collections/graye/products/graye-cupro-signature-tee-court-blue",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/4b38c62c-6e83-4edf-a56f-9e5aba5285aa.jpg?width=600",
+            "variantId": "50495651315951",
+            "silhouette": "fitted crew-neck tee, minimal cut",
+            "sleeve": "short",
+            "primaryColor": "#3a5a9c",
+            "material": "cupro blend"
+          },
+          {
+            "id": "graye-paper-dry-henley-mauve",
+            "name": "Paper Dry Henley Tee (Dusty Mauve)",
+            "price": 109,
+            "productUrl": "https://dors.com.sg/collections/graye/products/graye-paper-dry-henley-tee-dusty-mauve",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/0b42a145-7632-48d0-aa72-279c2e02d932.jpg?width=600",
+            "variantId": "50495652462831",
+            "silhouette": "relaxed henley tee, collarbone placket",
+            "sleeve": "short",
+            "primaryColor": "#b8a0a8",
+            "material": "PaperDry performance fabric"
+          },
+          {
+            "id": "graye-sculpt-wired-tee",
+            "name": "Sculpt Wired Tee",
+            "price": 129,
+            "productUrl": "https://dors.com.sg/collections/graye/products/graye-sculpt-wired-tee",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/d575406b-31e2-4645-8b68-0c878f91880c.jpg?width=600",
+            "variantId": "48704880148719",
+            "silhouette": "structured crew-neck tee, wired collar",
+            "sleeve": "short",
+            "primaryColor": "#1c1c1e",
+            "material": "recycled nylon blend"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bag",
+      "label": "Bag",
+      "brands": { "female": "TOW TOW", "male": "TOW TOW" },
+      "items": {
+        "female": [
+          {
+            "id": "pail-series-03",
+            "name": "Pail Series 03",
+            "price": 255,
+            "productUrl": "https://dors.com.sg/collections/tow-tow/products/tow-tow-pail-series-03",
+            "image": "https://dors.com.sg/cdn/shop/files/d2ac6a90-0175-4aae-a724-e3e119ecf4a4.png?width=600",
+            "variantId": "49628299133167",
+            "silhouette": "modular open-top bucket bag, long strap",
+            "primaryColor": "#c07a5b",
+            "accentColor": "#a9d9c4",
+            "material": "lightweight leather"
+          },
+          {
+            "id": "mummy-twiggy",
+            "name": "Mummy Twiggy",
+            "price": 245,
+            "productUrl": "https://dors.com.sg/collections/tow-tow/products/tow-tow-mummy-twiggy",
+            "image": "https://dors.com.sg/cdn/shop/files/bf2f4d13-2057-4119-99a5-9ef4e999228a.jpg?width=600",
+            "variantId": "49628298739951",
+            "silhouette": "structured flap bag, sculptural tassel",
+            "primaryColor": "#4b2f5e",
+            "material": "leather"
+          },
+          {
+            "id": "basket-3-0",
+            "name": "Basket 3.0",
+            "price": 290,
+            "productUrl": "https://dors.com.sg/collections/tow-tow/products/tow-tow-basket-3-0",
+            "image": "https://dors.com.sg/cdn/shop/files/8b6b4548-538b-4967-9c6a-b6bd264a6a68.jpg?width=600",
+            "variantId": "49628298969327",
+            "silhouette": "structured bucket bag, pebbled texture, top handle",
+            "primaryColor": "#a68f76",
+            "material": "pebbled leather"
+          },
+          {
+            "id": "tow-tow-jar",
+            "name": "Jar Tote",
+            "price": 345,
+            "productUrl": "https://dors.com.sg/collections/tow-tow/products/tow-tow-jar",
+            "image": "https://dors.com.sg/cdn/shop/files/5a7d0aec-4d39-483a-b434-f1092ef22997.jpg?width=600",
+            "variantId": "49628298838255",
+            "silhouette": "structured bucket tote, adjustable strap",
+            "primaryColor": "#4a5240",
+            "material": "pebbled leather"
+          }
+        ],
+        "male": [
+          {
+            "id": "tow-tow-funnel",
+            "name": "Funnel",
+            "price": 485,
+            "productUrl": "https://dors.com.sg/collections/tow-tow/products/tow-tow-funnel",
+            "image": "https://dors.com.sg/cdn/shop/files/b479ac87-4697-4a13-8dc9-62dfa011670b.jpg?width=600",
+            "variantId": "49628298346735",
+            "silhouette": "modular tote, detachable pocket, spacious",
+            "primaryColor": "#b9b3c4",
+            "material": "nappa leather"
+          },
+          {
+            "id": "tow-tow-jill-pill",
+            "name": "Jill Pill 2.0",
+            "price": 245,
+            "productUrl": "https://dors.com.sg/collections/tow-tow/products/tow-tow-jill-pill-2-0",
+            "image": "https://dors.com.sg/cdn/shop/files/a7309204-77de-43af-ba88-c85866ab35fa.jpg?width=600",
+            "variantId": "49628298510575",
+            "silhouette": "structured flap bag, top handle, tassel",
+            "primaryColor": "#b07d47",
+            "accentColor": "#bcd3df",
+            "material": "nappa leather"
+          },
+          {
+            "id": "tow-tow-jar",
+            "name": "Jar Tote",
+            "price": 345,
+            "productUrl": "https://dors.com.sg/collections/tow-tow/products/tow-tow-jar",
+            "image": "https://dors.com.sg/cdn/shop/files/5a7d0aec-4d39-483a-b434-f1092ef22997.jpg?width=600",
+            "variantId": "49628298838255",
+            "silhouette": "structured bucket tote, adjustable strap",
+            "primaryColor": "#4a5240",
+            "material": "pebbled leather",
+            "note": "Also offered in the female set — TOW TOW bags are unisex and the brand stocks only 6, so 2 appear in both lists."
+          },
+          {
+            "id": "basket-3-0",
+            "name": "Basket 3.0",
+            "price": 290,
+            "productUrl": "https://dors.com.sg/collections/tow-tow/products/tow-tow-basket-3-0",
+            "image": "https://dors.com.sg/cdn/shop/files/8b6b4548-538b-4967-9c6a-b6bd264a6a68.jpg?width=600",
+            "variantId": "49628298969327",
+            "silhouette": "structured bucket bag, pebbled texture, top handle",
+            "primaryColor": "#a68f76",
+            "material": "pebbled leather",
+            "note": "Also offered in the female set — see note above."
+          }
+        ]
+      }
+    },
+    {
+      "id": "jewellery",
+      "label": "Jewellery",
+      "multi": true,
+      "brands": { "female": "EMBRACE JEWELLERY", "male": "EMBRACE JEWELLERY" },
+      "items": {
+        "female": [
+          {
+            "id": "orchid-necklace",
+            "name": "Orchid Necklace",
+            "price": 108,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-orchid-necklace",
+            "image": "https://dors.com.sg/cdn/shop/files/f7b5c79b-0932-4921-a4c4-d6205677d7f2.jpg?width=600",
+            "variantId": "50174505615599",
+            "jewelKind": "necklace",
+            "silhouette": "fine chain necklace, floral orchid pendant",
+            "primaryColor": "#c9a24b",
+            "accentColor": "#b09fd6",
+            "material": "18k gold-plated"
+          },
+          {
+            "id": "green-whisper-earrings",
+            "name": "Green Whisper Earrings",
+            "price": 65,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-green-whisper-earrings",
+            "image": "https://dors.com.sg/cdn/shop/files/8ccf4bfe-293f-44c9-b67a-212741af086d.jpg?width=600",
+            "variantId": "47472401940719",
+            "jewelKind": "earrings",
+            "silhouette": "small hoop drop earrings, round stone",
+            "primaryColor": "#6fae7e",
+            "material": "aventurine + sterling silver"
+          },
+          {
+            "id": "cheongsam-chicks-earrings",
+            "name": "Cheongsam Chicks Earrings",
+            "price": 108,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-cheongsam-chicks-earrings",
+            "image": "https://dors.com.sg/cdn/shop/files/8e75eac4-d134-42cf-9a09-c62fddca76aa.jpg?width=600",
+            "variantId": "47998537335023",
+            "jewelKind": "earrings",
+            "silhouette": "gold-plated drop earrings, heritage motif",
+            "primaryColor": "#c9a24b",
+            "material": "18k gold-plated"
+          },
+          {
+            "id": "parang-floral-necklace",
+            "name": "Parang Floral Necklace",
+            "price": 149,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-parang-floral-necklace",
+            "image": "https://dors.com.sg/cdn/shop/files/77dca29b-ffda-4ff4-b071-78afbd0b4cd1.jpg?width=600",
+            "variantId": "49491639042287",
+            "jewelKind": "necklace",
+            "silhouette": "statement necklace, pastel-gold floral motif",
+            "primaryColor": "#c9a24b",
+            "accentColor": "#c7a9d6",
+            "material": "18k gold-plated"
+          },
+          {
+            "id": "white-orchid-earrings",
+            "name": "White Orchid Earrings",
+            "price": 95,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-white-orchid-earrings",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/6f69f244-7daa-40b7-8634-e443d66c2d55.jpg?width=600",
+            "variantId": "50493615309039",
+            "jewelKind": "earrings",
+            "silhouette": "drop earrings, white orchid petal motif",
+            "primaryColor": "#e8e2d4",
+            "accentColor": "#c9a24b",
+            "material": "18k gold-plated"
+          },
+          {
+            "id": "fan-necklace",
+            "name": "Fan Necklace",
+            "price": 119,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-fan-necklace",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/47f028b1-9a1c-4fc0-8106-3c17ab9cb74a.jpg?width=600",
+            "variantId": "50269021667567",
+            "jewelKind": "necklace",
+            "silhouette": "fan-shaped pendant necklace, cobalt and gold",
+            "primaryColor": "#c9a24b",
+            "accentColor": "#3560a0",
+            "material": "18k gold-plated porcelain"
+          },
+          {
+            "id": "peranakan-tile-earrings",
+            "name": "Peranakan Tile Earrings",
+            "price": 89.9,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-peranakan-tile-earrings",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/f7f82e64-8465-4aad-ba78-3ddb20d0854c.jpg?width=600",
+            "variantId": "47998537662703",
+            "jewelKind": "earrings",
+            "silhouette": "stud earrings, Peranakan tile motif",
+            "primaryColor": "#2f8f5c",
+            "accentColor": "#c9a24b",
+            "material": "18k gold-plated"
+          }
+        ],
+        "male": [
+          {
+            "id": "kintsugi-cuff",
+            "name": "Kintsugi Cuff",
+            "price": 139,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-kintsugi-cuff",
+            "image": "https://dors.com.sg/cdn/shop/files/48887668-9874-4488-b2be-37b26f0d2a29.jpg?width=600",
+            "variantId": "50174505189615",
+            "jewelKind": "cuff",
+            "silhouette": "wide textured cuff bracelet, worn on the wrist",
+            "primaryColor": "#c9a24b",
+            "material": "18k gold-plated"
+          },
+          {
+            "id": "parang-floral-ring",
+            "name": "Parang Floral Ring",
+            "price": 99,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-parang-floral-ring",
+            "image": "https://dors.com.sg/cdn/shop/files/144403c7-cbe0-4db8-86a6-a05d94597fa0.jpg?width=600",
+            "variantId": "49491638976751",
+            "jewelKind": "ring",
+            "silhouette": "cut-out floral ring, worn on the hand",
+            "primaryColor": "#c9a24b",
+            "material": "18k gold-plated"
+          },
+          {
+            "id": "batik-butterfly-brooch",
+            "name": "Batik Butterfly Brooch (Lapel Pin)",
+            "price": 95,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-batik-butterfly-brooch",
+            "image": "https://dors.com.sg/cdn/shop/files/52d9085a-dd5b-4a91-bf68-97cd08b90a49.jpg?width=600",
+            "variantId": "49491639173359",
+            "jewelKind": "brooch",
+            "silhouette": "gold-plated brooch worn as a lapel pin on the chest",
+            "primaryColor": "#c9a24b",
+            "accentColor": "#1f4e5f",
+            "material": "18k gold-plated"
+          },
+          {
+            "id": "daun-necklace",
+            "name": "Daun Necklace",
+            "price": 89.9,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-daun-necklace",
+            "image": "https://dors.com.sg/cdn/shop/files/b6c2ac06-f666-4258-8189-938419d606c5.jpg?width=600",
+            "variantId": "49491639304431",
+            "jewelKind": "necklace",
+            "silhouette": "pendant necklace, batik leaf motif",
+            "primaryColor": "#c9a24b",
+            "material": "18k gold-plated"
+          },
+          {
+            "id": "fan-necklace-male",
+            "name": "Fan Necklace",
+            "price": 119,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-fan-necklace",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/47f028b1-9a1c-4fc0-8106-3c17ab9cb74a.jpg?width=600",
+            "variantId": "50269021667567",
+            "jewelKind": "necklace",
+            "silhouette": "fan-shaped pendant necklace, cobalt and gold",
+            "primaryColor": "#c9a24b",
+            "accentColor": "#3560a0",
+            "material": "18k gold-plated porcelain"
+          },
+          {
+            "id": "peranakan-tile-earrings-male",
+            "name": "Peranakan Tile Earrings",
+            "price": 89.9,
+            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-peranakan-tile-earrings",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/f7f82e64-8465-4aad-ba78-3ddb20d0854c.jpg?width=600",
+            "variantId": "47998537662703",
+            "jewelKind": "earrings",
+            "silhouette": "stud earrings, Peranakan tile motif",
+            "primaryColor": "#2f8f5c",
+            "accentColor": "#c9a24b",
+            "material": "18k gold-plated",
+            "note": "Confirmed-variantId item also in female set."
+          }
+        ]
+      }
+    },
+    {
+      "id": "extra",
+      "label": "Extra",
+      "brands": { "female": "PHOTO PHACTORY", "male": "PHOTO PHACTORY" },
+      "items": {
+        "female": [
+          {
+            "id": "jiwas-wrap-skirt-blue",
+            "name": "Jiwas Wrap Skirt (Blue)",
+            "price": 89,
+            "productUrl": "https://dors.com.sg/products/photo-phactory-jiwas-wrap-skirt-singapore-girl-skirt-blue",
+            "image": "https://dors.com.sg/cdn/shop/files/8bab0aa5-b36d-4639-9376-38ce73c09fe0.png?width=600",
+            "variantId": "50215862763759",
+            "kind": "skirt",
+            "silhouette": "wrap skirt, satin drape",
+            "primaryColor": "#3a63c9",
+            "material": "satin, batik print"
+          },
+          {
+            "id": "peranakan-midi-skirt-tuscany",
+            "name": "Peranakan Pleated Midi Skirt (Tuscany)",
+            "price": 98,
+            "productUrl": "https://dors.com.sg/products/photo-phactory-peranakan-pleated-midi-skirt-tuscany",
+            "image": "https://dors.com.sg/cdn/shop/files/ddd043d2-d7f3-432a-805e-624abbd8fa7f.jpg?width=600",
+            "variantId": "50215871316207",
+            "kind": "skirt",
+            "silhouette": "pleated A-line midi skirt, heritage tile print",
+            "primaryColor": "#c9622d",
+            "accentColor": "#2f6fe0",
+            "material": "polyester silk"
+          },
+          {
+            "id": "peranakan-midi-skirt-emerald",
+            "name": "Peranakan Pleated Midi Skirt (Emerald)",
+            "price": 98,
+            "productUrl": "https://dors.com.sg/products/photo-phactory-peranakan-pleated-midi-skirt-emerald",
+            "image": "https://dors.com.sg/cdn/shop/files/728ea86c-e293-44c4-abbc-6b69cdc46dcf.jpg?width=600",
+            "variantId": "50215871054063",
+            "kind": "skirt",
+            "silhouette": "pleated A-line midi skirt, emerald heritage print",
+            "primaryColor": "#1f7a5c",
+            "material": "polyester silk"
+          },
+          {
+            "id": "jiwas-wrap-skirt-green",
+            "name": "Jiwas Wrap Skirt (Green)",
+            "price": 89,
+            "productUrl": "https://dors.com.sg/products/photo-phactory-jiwas-wrap-skirt-singapore-girl-skirt-green",
+            "image": "https://dors.com.sg/cdn/shop/files/0e71f6a8-9ca1-4d7d-ae01-85f02e814502.jpg?width=600",
+            "variantId": "50215861649647",
+            "kind": "skirt",
+            "silhouette": "wrap skirt, green satin batik drape",
+            "primaryColor": "#2f8f5c",
+            "material": "satin, batik print"
+          }
+        ],
+        "male": [
+          {
+            "id": "rowhouse-travel-pouch",
+            "name": "Colorful Rowhouse Travel Pouch",
+            "price": 39,
+            "productUrl": "https://dors.com.sg/products/photo-phactory-colorful-rowhouse-design-travel-pouch",
+            "image": "https://dors.com.sg/cdn/shop/files/fe8566af-df27-4163-bc80-bab282231643.jpg?width=600",
+            "variantId": "49995168317679",
+            "kind": "pouch",
+            "silhouette": "zip pouch, shophouse row print",
+            "primaryColor": "#2fa39a",
+            "material": "canvas"
+          },
+          {
+            "id": "peranakan-tiles-pouch-tuscany",
+            "name": "Peranakan Tiles Travel Pouch (Tuscany)",
+            "price": 39,
+            "productUrl": "https://dors.com.sg/products/photo-phactory-peranakan-tiles-design-travel-pouch-tuscany",
+            "image": "https://dors.com.sg/cdn/shop/files/aeb0c668-2a7d-4e90-92f8-07104b9e0cc7.jpg?width=600",
+            "variantId": "49995168186607",
+            "kind": "pouch",
+            "silhouette": "zip pouch, Peranakan tile print",
+            "primaryColor": "#c9622d",
+            "material": "canvas"
+          },
+          {
+            "id": "chinatown-pouch-royal-blue",
+            "name": "Chinatown Travel Pouch (Royal Blue)",
+            "price": 39,
+            "productUrl": "https://dors.com.sg/products/photo-phactory-chinatown-travel-pouch-royal-blue",
+            "image": "https://dors.com.sg/cdn/shop/files/e4d773eb-ebaa-494c-b6e4-de77ed5d3d97.jpg?width=600",
+            "variantId": "49995167629551",
+            "kind": "pouch",
+            "silhouette": "zip pouch, royal blue Peranakan motif",
+            "primaryColor": "#2f4fa0",
+            "material": "canvas"
+          },
+          {
+            "id": "peranakan-tiles-pouch-emerald",
+            "name": "Peranakan Tiles Travel Pouch (Emerald)",
+            "price": 39,
+            "productUrl": "https://dors.com.sg/products/photo-phactory-peranakan-tiles-design-travel-pouch-emerald",
+            "image": "https://dors.com.sg/cdn/shop/files/c10dbd08-3814-48c5-aeae-ec583b1add31.jpg?width=600",
+            "variantId": "49995167367407",
+            "kind": "pouch",
+            "silhouette": "zip pouch, emerald Peranakan tile print",
+            "primaryColor": "#1f7a5c",
+            "material": "canvas"
+          }
+        ]
+      }
+    }
+  ]
+}
