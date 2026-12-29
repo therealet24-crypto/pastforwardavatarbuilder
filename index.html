@@ -3,21 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Past Forward Avatar Builder — Design Orchard</title>
-<meta name="description" content="Build your CNY avatar with real pieces from Design Orchard (DORS): SABRINAGOH, TOW TOW, EMBRACE JEWELLERY and PHOTO PHACTORY.">
+<title>Past Forward LNY Lookbook — Design Orchard | DORS</title>
+<meta name="description" content="Style your 3D Lunar New Year look with real Singaporean designer pieces from Design Orchard (DORS): SABRINAGOH, GRAYE, 3EIGHTH, TOW TOW, EMBRACE JEWELLERY and PHOTO PHACTORY.">
+<link rel="icon" href="https://dors.com.sg/cdn/shop/files/DORS_Interlock_Black_on_Jade.jpg?crop=center&height=48&v=1773728584&width=48" type="image/jpeg">
+<link rel="apple-touch-icon" href="https://dors.com.sg/cdn/shop/files/DORS_Interlock_Black_on_Jade.jpg?crop=center&height=180&v=1773728584&width=180">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Roboto+Condensed:ital,wght@0,400;0,500;0,700;1,700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- DORS site nav -->
-<div class="dors-topbar">Free local shipping for orders above $120&nbsp;&nbsp;·&nbsp;&nbsp;Visit us at 250 Orchard Road, Singapore 238905</div>
+<!-- DORS storefront announcement bar & sticky header -->
+<div class="dors-topbar">Lunar New Year &nbsp;·&nbsp; Past Forward at Design Orchard &nbsp;·&nbsp; 250 Orchard Road &nbsp;·&nbsp; Free local shipping above $120</div>
 <header class="dors-nav">
   <div class="dors-nav-inner">
-    <a href="https://dors.com.sg" class="dors-nav-logo-link" target="_blank" rel="noopener">
-      <img src="https://dors.com.sg/cdn/shop/files/DORS_WO_PADDING.png?v=1777353463&width=400" alt="Design Orchard" class="dors-nav-logo-img">
+    <a href="https://dors.com.sg" class="dors-nav-logo-link" target="_blank" rel="noopener" aria-label="Design Orchard (DORS) home">
+      <img src="https://dors.com.sg/cdn/shop/files/DORS_WO_PADDING.png?v=1777353463&width=400" alt="DORS — Design Orchard" class="dors-nav-logo-img" onerror="this.style.display='none';this.nextElementSibling.hidden=false;">
+      <span class="dors-nav-logo-fallback" hidden>DORS</span>
     </a>
     <nav class="dors-nav-links" aria-label="Main navigation">
       <a href="https://dors.com.sg/collections/new-in" target="_blank" rel="noopener">New</a>
@@ -27,19 +30,20 @@
       <a href="https://dors.com.sg/collections/beauty" target="_blank" rel="noopener">Beauty</a>
       <a href="https://dors.com.sg/collections/home" target="_blank" rel="noopener">Home</a>
       <a href="https://dors.com.sg/pages/brands" target="_blank" rel="noopener">Brands</a>
+      <a href="#app" class="dors-nav-featured">Past Forward</a>
     </nav>
     <div class="dors-nav-actions">
-      <a href="https://dors.com.sg/search" target="_blank" rel="noopener" class="dors-nav-btn" aria-label="Search">
+      <a href="https://dors.com.sg/search" target="_blank" rel="noopener" class="dors-nav-btn" aria-label="Search DORS">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
         </svg>
       </a>
-      <a href="https://dors.com.sg/account" target="_blank" rel="noopener" class="dors-nav-btn" aria-label="Account">
+      <a href="https://dors.com.sg/account" target="_blank" rel="noopener" class="dors-nav-btn" aria-label="DORS Account">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
         </svg>
       </a>
-      <a href="https://dors.com.sg/cart" target="_blank" rel="noopener" class="dors-nav-btn" aria-label="Cart">
+      <a href="https://dors.com.sg/cart" target="_blank" rel="noopener" class="dors-nav-btn" aria-label="DORS Cart">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>
         </svg>
@@ -48,170 +52,100 @@
   </div>
 </header>
 
-<!-- CAMPAIGN INTRO -->
-<section class="ci" id="campaign-intro">
-  <!-- background ornaments -->
-  <svg class="ci-ornament ci-ornament-tl" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-    <!-- cranes top-left -->
-    <g opacity="0.18" fill="#7D1318">
-      <path d="M30,60 Q50,40 70,55 Q55,65 30,60Z"/>
-      <path d="M70,55 Q90,35 105,52 Q88,60 70,55Z"/>
-      <ellipse cx="28" cy="62" rx="6" ry="3" transform="rotate(-20,28,62)"/>
-      <path d="M26,68 Q22,80 18,74 Q24,72 26,68Z"/>
-      <path d="M30,68 Q34,82 38,74 Q32,72 30,68Z"/>
-      <ellipse cx="103" cy="54" rx="6" ry="3" transform="rotate(-25,103,54)"/>
-      <path d="M101,60 Q97,72 93,66 Q99,64 101,60Z"/>
-      <path d="M105,60 Q109,74 113,66 Q107,64 105,60Z"/>
-      <!-- second crane, offset -->
-      <path d="M15,100 Q35,80 55,95 Q40,105 15,100Z"/>
-      <ellipse cx="13" cy="102" rx="5" ry="2.5" transform="rotate(-20,13,102)"/>
-      <path d="M11,107 Q8,118 5,113 Q10,111 11,107Z"/>
-      <path d="M15,107 Q18,119 22,113 Q16,111 15,107Z"/>
-    </g>
-    <!-- cloud scrolls -->
-    <g opacity="0.12" stroke="#7D1318" stroke-width="1.2" fill="none">
-      <path d="M10,30 Q20,22 30,30 Q40,22 50,30"/>
-      <path d="M60,15 Q70,8 80,15 Q90,8 100,15"/>
-    </g>
-  </svg>
-
-  <svg class="ci-ornament ci-ornament-tr" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-    <!-- lanterns top-right -->
-    <g opacity="0.18" fill="#D8261C">
-      <rect x="140" y="20" width="2" height="12" rx="1" fill="#7D1318"/>
-      <ellipse cx="141" cy="38" rx="10" ry="14"/>
-      <rect x="138" y="50" width="6" height="3" rx="1" fill="#EFA037"/>
-      <line x1="141" y1="53" x2="141" y2="62" stroke="#EFA037" stroke-width="1.5"/>
-      <!-- tassels -->
-      <line x1="138" y1="62" x2="136" y2="72" stroke="#EFA037" stroke-width="1"/>
-      <line x1="141" y1="62" x2="141" y2="73" stroke="#EFA037" stroke-width="1"/>
-      <line x1="144" y1="62" x2="146" y2="72" stroke="#EFA037" stroke-width="1"/>
-      <!-- second lantern -->
-      <rect x="168" y="40" width="2" height="10" rx="1" fill="#7D1318"/>
-      <ellipse cx="169" cy="56" rx="9" ry="13" fill="#EFA037" opacity="0.9"/>
-      <rect x="166" y="67" width="6" height="3" rx="1" fill="#D8261C"/>
-      <line x1="169" y1="70" x2="169" y2="78" stroke="#D8261C" stroke-width="1.5"/>
-      <line x1="167" y1="78" x2="165" y2="87" stroke="#D8261C" stroke-width="1"/>
-      <line x1="169" y1="78" x2="169" y2="88" stroke="#D8261C" stroke-width="1"/>
-      <line x1="171" y1="78" x2="173" y2="87" stroke="#D8261C" stroke-width="1"/>
-    </g>
-    <!-- cloud scroll -->
-    <g opacity="0.12" stroke="#7D1318" stroke-width="1.2" fill="none">
-      <path d="M100,20 Q110,13 120,20 Q130,13 140,20"/>
-    </g>
-  </svg>
-
-  <svg class="ci-ornament ci-ornament-br" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-    <!-- bamboo right edge -->
-    <g opacity="0.15" stroke="#96A99A" fill="none">
-      <line x1="160" y1="0" x2="160" y2="200" stroke-width="8" stroke-linecap="round"/>
-      <line x1="150" y1="0" x2="150" y2="200" stroke-width="5" stroke-linecap="round"/>
-      <!-- nodes -->
-      <line x1="156" y1="50" x2="164" y2="50" stroke-width="3" stroke="#7D1318" opacity="0.6"/>
-      <line x1="146" y1="70" x2="154" y2="70" stroke-width="2.5" stroke="#7D1318" opacity="0.6"/>
-      <line x1="156" y1="120" x2="164" y2="120" stroke-width="3" stroke="#7D1318" opacity="0.6"/>
-      <line x1="146" y1="150" x2="154" y2="150" stroke-width="2.5" stroke="#7D1318" opacity="0.6"/>
-      <!-- leaves -->
-      <path d="M160,80 Q175,70 185,80" stroke-width="1.5" stroke="#96A99A" opacity="0.7"/>
-      <path d="M150,40 Q135,30 128,40" stroke-width="1.5" stroke="#96A99A" opacity="0.7"/>
-      <path d="M160,160 Q172,148 180,155" stroke-width="1.5" stroke="#96A99A" opacity="0.7"/>
-    </g>
-    <!-- koi fish -->
-    <g opacity="0.15" fill="#D8261C">
-      <ellipse cx="100" cy="170" rx="22" ry="10" transform="rotate(-15,100,170)"/>
-      <path d="M78,178 Q68,168 68,178 Q68,188 78,178Z" fill="#EFA037"/>
-      <circle cx="115" cy="164" r="2" fill="#231F20"/>
-    </g>
-  </svg>
-
+<!-- REFINED DESIGN ORCHARD × LUNAR NEW YEAR CAMPAIGN BANNER -->
+<section class="ci" id="campaign-intro" aria-label="Past Forward Lunar New Year campaign">
   <div class="ci-inner">
-    <p class="ci-eyebrow">PAST FORWARD × DESIGN ORCHARD</p>
-    <h1 class="ci-headline">Tradition,&nbsp;<em>Reinterpreted.</em></h1>
-    <div class="ci-rule"></div>
-    <p class="ci-body">LNY carries generations of culture, meaning and tradition — but the way it is expressed can often feel repetitive, fixed, and disconnected from how you dress today. You don't reject LNY tradition; you reject being told what LNY should look like.</p>
-    <p class="ci-body">Past Forward turns this tension into an opportunity by reimagining tradition as something to be interpreted, not simply followed — bringing cultural heritage into contemporary fashion, giving you the freedom to express where you come from through what you choose to wear.</p>
-    <button class="ci-cta" id="ciCta">Build your avatar →</button>
-    <p class="ci-collab">In collaboration with <strong>SABRINAGOH · TOW TOW · EMBRACE JEWELLERY · PHOTO PHACTORY</strong></p>
+    <div class="ci-copy">
+      <p class="ci-eyebrow"><span class="ci-tag">LUNAR NEW YEAR</span> PAST FORWARD × DESIGN ORCHARD</p>
+      <h1 class="ci-headline">Tradition, <em>Reinterpreted.</em></h1>
+      <p class="ci-body">Celebrating Singapore's local design community this Lunar New Year — preview how silhouettes, Peranakan pleats, and heritage prints look on you in 3D.</p>
+      <p class="ci-collab">Featuring <strong>SABRINAGOH · GRAYE · 3EIGHTH · TOW TOW · EMBRACE JEWELLERY · PHOTO PHACTORY</strong></p>
+    </div>
+    <div class="ci-action">
+      <button class="ci-cta" id="ciCta">Enter the Fitting Room ↓</button>
+    </div>
   </div>
 </section>
 
 <div class="app" id="app">
 
   <header class="app-header">
-    <p class="app-header-eyebrow">Past Forward × Design Orchard</p>
+    <p class="app-header-eyebrow">Lunar New Year &nbsp;·&nbsp; Past Forward × Design Orchard</p>
     <div class="app-header-rule"></div>
-    <h1 class="app-header-title">Build Your Look</h1>
+    <h2 class="app-header-title">Curate Your LNY Edit</h2>
   </header>
 
   <ol class="step-track" id="stepTrack" aria-label="Progress">
-    <li class="step-dot active" data-step="0" aria-label="Step 1: Create avatar" aria-current="step"><span class="step-num">01</span><span class="step-label">SILHOUETTE</span></li>
-    <li class="step-dot" data-step="1" aria-label="Step 2: Choose outfit"><span class="step-num">02</span><span class="step-label">WARDROBE</span></li>
-    <li class="step-dot" data-step="2" aria-label="Step 3: Your look"><span class="step-num">03</span><span class="step-label">THE LOOK</span></li>
+    <li class="step-dot active" data-step="0" aria-label="Step 1: Silhouette" aria-current="step"><span class="step-num">01</span><span class="step-label">SILHOUETTE</span></li>
+    <li class="step-dot" data-step="1" aria-label="Step 2: Fitting Room"><span class="step-num">02</span><span class="step-label">FITTING ROOM</span></li>
+    <li class="step-dot" data-step="2" aria-label="Step 3: Lookbook"><span class="step-num">03</span><span class="step-label">LOOKBOOK</span></li>
   </ol>
 
-  <!-- SCREEN 0: Avatar creation -->
+  <!-- SCREEN 0: Natural, Unforced Figure Personalisation -->
   <section class="screen" id="screen-create" data-screen="0">
     <div class="stage">
-      <svg id="avatarSvg" class="avatar-svg" viewBox="0 0 320 460" role="img" aria-label="Your avatar preview"></svg>
+      <div id="avatarStageCreate" class="avatar-3d-slot"></div>
     </div>
 
     <div class="screen-body">
-      <p class="screen-lead">Start with a base figure, then style the hair and skin.</p>
+      <p class="screen-lead">Tailor the figure's silhouette, complexion, and hair to preview how each piece sits on you.</p>
 
       <div class="picker-group">
-        <h2>Base figure</h2>
+        <h2>Silhouette</h2>
         <div class="chip-row" data-choice="sex">
-          <button class="chip" data-value="female">Female</button>
-          <button class="chip" data-value="male">Male</button>
+          <button class="chip" data-value="female">Womenswear</button>
+          <button class="chip" data-value="male">Menswear</button>
         </div>
       </div>
 
       <div class="picker-group">
-        <h2>Hair style</h2>
-        <div class="chip-row" data-choice="hairStyle">
-          <button class="chip" data-value="long">Long</button>
-          <button class="chip" data-value="bob">Bob</button>
-          <button class="chip" data-value="bun">Bun / Short</button>
+        <div class="picker-head">
+          <h2>Complexion</h2>
+          <span class="picker-note" id="skinToneNote">Medium</span>
         </div>
-      </div>
-
-      <div class="picker-group" id="facialHairGroup" hidden>
-        <h2>Facial hair</h2>
-        <div class="chip-row" data-choice="facialHair">
-          <button class="chip active" data-value="none">None</button>
-          <button class="chip" data-value="mustache">Moustache</button>
-          <button class="chip" data-value="beard">Beard</button>
-        </div>
-      </div>
-
-      <div class="picker-group">
-        <h2>Hair colour</h2>
-        <div class="swatch-row" data-choice="hairColor">
-          <button class="swatch" data-value="#1b1611" style="--sw:#1b1611" aria-label="Black"></button>
-          <button class="swatch" data-value="#4a2e1e" style="--sw:#4a2e1e" aria-label="Brown"></button>
-          <button class="swatch" data-value="#8a5a2b" style="--sw:#8a5a2b" aria-label="Auburn"></button>
-          <button class="swatch" data-value="#c9a24b" style="--sw:#c9a24b" aria-label="Gold"></button>
+        <div class="tone-strip" data-choice="skinTone" role="group" aria-label="Complexion tones">
+          <button class="tone-dot" data-value="#f7dec8" data-label="Fair" style="--sw:#f7dec8" title="Fair" aria-label="Fair"></button>
+          <button class="tone-dot" data-value="#f0c7a4" data-label="Light" style="--sw:#f0c7a4" title="Light" aria-label="Light"></button>
+          <button class="tone-dot" data-value="#e1ae82" data-label="Medium" style="--sw:#e1ae82" title="Medium" aria-label="Medium"></button>
+          <button class="tone-dot" data-value="#c98e5e" data-label="Medium Tan" style="--sw:#c98e5e" title="Medium Tan" aria-label="Medium Tan"></button>
+          <button class="tone-dot" data-value="#a96f43" data-label="Tan" style="--sw:#a96f43" title="Tan" aria-label="Tan"></button>
+          <button class="tone-dot" data-value="#7e4d2c" data-label="Brown" style="--sw:#7e4d2c" title="Brown" aria-label="Brown"></button>
+          <button class="tone-dot" data-value="#4e2d1b" data-label="Deep" style="--sw:#4e2d1b" title="Deep" aria-label="Deep"></button>
         </div>
       </div>
 
       <div class="picker-group">
-        <h2>Skin tone</h2>
-        <div class="swatch-row" data-choice="skinTone">
-          <button class="swatch" data-value="#f4d3b3" style="--sw:#f4d3b3" aria-label="Light"></button>
-          <button class="swatch" data-value="#ebbf98" style="--sw:#ebbf98" aria-label="Light-medium"></button>
-          <button class="swatch" data-value="#d9a878" style="--sw:#d9a878" aria-label="Medium"></button>
-          <button class="swatch" data-value="#9c6b45" style="--sw:#9c6b45" aria-label="Deep"></button>
+        <div class="picker-head">
+          <h2>Hair</h2>
+          <span class="picker-note">Optional</span>
+        </div>
+        <div class="chip-row chip-row-compact" data-choice="hairStyle">
+          <button class="chip chip-subtle" data-value="none">None</button>
+          <button class="chip chip-subtle" data-value="bun">Sleek Bun</button>
+          <button class="chip chip-subtle" data-value="bob">Soft Bob</button>
+          <button class="chip chip-subtle" data-value="long">Long Waves</button>
+        </div>
+
+        <div class="hair-shade-wrap" id="hairColorWrap">
+          <div class="tone-strip tone-strip-hair" data-choice="hairColor" role="group" aria-label="Hair shade">
+            <button class="tone-dot tone-dot-sm" data-value="#181513" data-label="Jet Black" style="--sw:#181513" title="Jet Black" aria-label="Jet Black"></button>
+            <button class="tone-dot tone-dot-sm" data-value="#2d221b" data-label="Espresso" style="--sw:#2d221b" title="Espresso" aria-label="Espresso"></button>
+            <button class="tone-dot tone-dot-sm" data-value="#4b3426" data-label="Chestnut" style="--sw:#4b3426" title="Chestnut" aria-label="Chestnut"></button>
+            <button class="tone-dot tone-dot-sm" data-value="#6e4d37" data-label="Warm Brown" style="--sw:#6e4d37" title="Warm Brown" aria-label="Warm Brown"></button>
+            <button class="tone-dot tone-dot-sm" data-value="#8e6b4a" data-label="Ash Honey" style="--sw:#8e6b4a" title="Ash Honey" aria-label="Ash Honey"></button>
+          </div>
+          <span class="picker-note" id="hairColorNote">Espresso</span>
         </div>
       </div>
 
-      <button class="btn-primary" id="toOutfit">Start dressing up →</button>
+      <button class="btn-primary" id="toOutfit">Enter the Fitting Room →</button>
     </div>
   </section>
 
-  <!-- SCREEN 1: Outfit builder -->
+  <!-- SCREEN 1: Fitting room / wardrobe curation -->
   <section class="screen" id="screen-outfit" data-screen="1" hidden>
     <div class="stage stage-compact">
-      <svg id="avatarSvgOutfit" class="avatar-svg" viewBox="0 0 320 460" role="img" aria-label="Your avatar with current outfit"></svg>
+      <div id="avatarStageOutfit" class="avatar-3d-slot avatar-3d-slot-compact"></div>
       <div class="running-total" id="runningTotal">SGD $0</div>
     </div>
 
@@ -223,90 +157,100 @@
       <div class="card-grid" id="cardGrid"></div>
 
       <div class="outfit-nav">
-        <button class="btn-ghost" id="backToCreate">← Back</button>
-        <button class="btn-primary" id="toFinal">See my look →</button>
+        <button class="btn-ghost" id="backToCreate">← Silhouette</button>
+        <button class="btn-primary" id="toFinal">Review Your Edit →</button>
       </div>
     </div>
   </section>
 
-  <!-- SCREEN 2: Final look -->
+  <!-- SCREEN 2: Lookbook spec sheet -->
   <section class="screen" id="screen-final" data-screen="2" hidden>
     <div class="stage" id="captureStage">
-      <svg id="avatarSvgFinal" class="avatar-svg" viewBox="0 0 320 460" role="img" aria-label="Your finished avatar"></svg>
+      <div id="avatarStageFinal" class="avatar-3d-slot"></div>
       <p class="watermark">Past Forward × Design Orchard</p>
     </div>
 
     <div class="screen-body">
-      <h2 class="final-heading">Your look</h2>
+      <h2 class="final-heading">Lookbook Spec Sheet</h2>
       <ul class="sku-list" id="skuList"></ul>
 
       <div class="total-row">
-        <span>Total</span>
+        <span>Total Edit</span>
         <strong id="finalTotal">SGD $0</strong>
       </div>
 
       <a class="btn-primary btn-cart" id="cartBtn" href="#" target="_blank" rel="noopener">Add all to DORS cart</a>
-      <button class="btn-secondary" id="shareBtn">Look at my avatar</button>
-      <button class="btn-ghost" id="editBtn">← Edit outfit</button>
+      <button class="btn-secondary" id="shareBtn">Share Lookbook Card</button>
+      <button class="btn-ghost" id="editBtn">← Return to Fitting Room</button>
     </div>
   </section>
 
 </div>
 
-<!-- SHOWCASE: what a shared link opens on — a read-only look + a CTA to build your own -->
-<section class="showcase" id="screen-showcase" hidden aria-label="A shared Past Forward look">
+<!-- SHOWCASE: read-only editorial lookbook link -->
+<section class="showcase" id="screen-showcase" hidden aria-label="A curated Past Forward Lunar New Year look">
 
-  <!-- Campaign explanation embedded for shared-link visitors -->
   <div class="ci-inner showcase-campaign">
-    <p class="ci-eyebrow">PAST FORWARD × DESIGN ORCHARD</p>
-    <h1 class="ci-headline">Tradition,&nbsp;<em>Reinterpreted.</em></h1>
+    <p class="ci-eyebrow"><span class="ci-tag">LUNAR NEW YEAR</span> PAST FORWARD × DESIGN ORCHARD</p>
+    <h1 class="ci-headline">Tradition, <em>Reinterpreted.</em></h1>
     <div class="ci-rule"></div>
-    <p class="ci-body">LNY carries generations of culture, meaning and tradition — but the way it is expressed can often feel repetitive, fixed, and disconnected from how you dress today.</p>
-    <p class="ci-body">Past Forward turns this tension into an opportunity: reimagining tradition as something to be interpreted, not simply followed — bringing cultural heritage into contemporary fashion.</p>
-    <p class="ci-collab">In collaboration with <strong>SABRINAGOH · TOW TOW · EMBRACE JEWELLERY · PHOTO PHACTORY</strong></p>
+    <p class="ci-body">Heritage carries generations of craft and colour — Past Forward reimagines Lunar New Year dressing through contemporary Singapore designers at 250 Orchard Road.</p>
+    <p class="ci-collab">Featuring <strong>SABRINAGOH · GRAYE · 3EIGHTH · TOW TOW · EMBRACE JEWELLERY · PHOTO PHACTORY</strong></p>
   </div>
 
-  <!-- Shared look -->
   <div class="showcase-look">
     <header class="app-header">
-      <p class="app-header-eyebrow">Past Forward × Design Orchard</p>
+      <p class="app-header-eyebrow">Lunar New Year &nbsp;·&nbsp; Past Forward × Design Orchard</p>
       <div class="app-header-rule"></div>
-      <h2 class="app-header-title">Build Your Look</h2>
+      <h2 class="app-header-title">Curated LNY Edit</h2>
     </header>
 
     <div class="stage showcase-stage">
-      <svg id="avatarSvgShowcase" class="avatar-svg" viewBox="0 0 320 460" role="img" aria-label="The shared avatar"></svg>
+      <div id="avatarStageShowcase" class="avatar-3d-slot"></div>
     </div>
 
     <ul class="sku-list" id="showcaseSkuList"></ul>
 
     <div class="total-row">
-      <span>Total</span>
+      <span>Total Edit</span>
       <strong id="showcaseTotal">SGD $0</strong>
     </div>
 
-    <a class="btn-cta" id="buildOwnBtn" href="./">Build your own avatar →</a>
+    <a class="btn-cta" id="buildOwnBtn" href="./">Curate Your Own Edit →</a>
     <a class="btn-secondary btn-cart" id="showcaseCartBtn" href="#" target="_blank" rel="noopener">Add all to DORS cart</a>
   </div>
 </section>
 
-<!-- Share sheet -->
-<div class="sheet-backdrop" id="sheetBackdrop" hidden>
-  <div class="sheet" role="dialog" aria-label="Share your avatar">
-    <h3>Share your look</h3>
-    <div class="sheet-preview">
-      <img id="sharePreviewImg" alt="Your avatar snapshot">
+<!-- DORS signature jade storefront footer -->
+<footer class="dors-footer">
+  <div class="dors-footer-inner">
+    <div class="dors-footer-brand">
+      <p class="dors-footer-wordmark">DESIGN ORCHARD · DORS</p>
+      <p class="dors-footer-meta">250 Orchard Road, Singapore 238905 &nbsp;·&nbsp; Curated Singapore Fashion &amp; Design</p>
     </div>
-    <button class="sheet-btn" id="copyLinkBtn">Copy link</button>
-    <button class="sheet-btn" id="downloadImgBtn">Download image</button>
+    <nav class="dors-footer-links" aria-label="Design Orchard links">
+      <a href="https://dors.com.sg" target="_blank" rel="noopener">Shop DORS</a>
+      <a href="https://dors.com.sg/pages/brands" target="_blank" rel="noopener">Local Brands</a>
+      <a href="https://dors.com.sg/collections/new-in" target="_blank" rel="noopener">New Arrivals</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- Share Lookbook Tear-Sheet dialog -->
+<div class="sheet-backdrop" id="sheetBackdrop" hidden>
+  <div class="sheet" role="dialog" aria-label="Share Lookbook Card">
+    <h3>Lookbook Tear-Sheet</h3>
+    <div class="sheet-preview">
+      <img id="sharePreviewImg" alt="Your Design Orchard Lunar New Year lookbook tear-sheet">
+    </div>
+    <button class="sheet-btn" id="copyLinkBtn">Copy Lookbook Link</button>
+    <button class="sheet-btn" id="downloadImgBtn">Download PNG</button>
     <button class="sheet-btn" id="nativeShareBtn" hidden>Share…</button>
     <button class="sheet-btn sheet-btn-close" id="closeSheetBtn">Close</button>
     <p class="sheet-status" id="sheetStatus" aria-live="polite"></p>
   </div>
 </div>
 
-<!-- html2canvas: free CDN library, used only for PNG export in the share flow -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-<script src="script.js"></script>
+<script type="module" src="script.js"></script>
 </body>
 </html>

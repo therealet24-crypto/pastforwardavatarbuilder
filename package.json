@@ -2,14 +2,8 @@
   "name": "past-forward-avatar-builder",
   "version": "1.0.0",
   "private": true,
+  "description": "Design Orchard (DORS) 3D Past Forward Avatar Builder",
   "scripts": {
-    "dev": "vite --open",
-    "preview": "vite preview --open"
-  },
-  "devDependencies": {
-    "vite": "^5.4.0"
-  },
-  "allowScripts": {
-    "esbuild@0.21.5": true
+    "dev": "powershell -ExecutionPolicy Bypass -File serve.ps1"
   }
 }

@@ -3,7 +3,7 @@
     "note": "Re-verified against dors.com.sg by direct HTTP fetch on 2026-07-29. Prices/images/variantIds are LIVE values and may drift. Colors/silhouettes derived from the real product photos (downloaded and visually inspected).",
     "structure": "Each category holds separate female/male SKU sets (4 each) plus a per-gender brand label. The outfit builder shows only the set matching the chosen base figure, so male avatars never see dresses or skirts.",
     "genderNotes": {
-      "top": "SABRINAGOH is a womenswear label — the female Top set now includes an actual top (Albie Oversize Shirt) alongside three dresses. The male Top set uses GRAYE (DORS's menswear brand), as the brief requested.",
+      "top": "SABRINAGOH is a womenswear label — the female Top set includes the festive Arleth Knit Top (Maroon) alongside three dresses. The male Top set uses GRAYE (DORS's menswear brand). A second womenswear-only CNY Tops section showcases 3EIGHTH (mutually exclusive with SABRINAGOH Top).",
       "bag": "TOW TOW stocks only 6 bags total and they are essentially unisex, so covering 4 female + 4 male means 2 bags (Jar Tote, Basket 3.0) appear in both lists rather than inventing SKUs that don't exist. The split is curatorial, not a claim the bags are gendered.",
       "jewellery": "This category is MULTI-SELECT (see 'multi': true) — the user can wear several pieces at once. EMBRACE is women-leaning; the male set is its most gender-neutral pieces (cuff on the wrist, ring on the hand, brooch as a lapel pin, and a unisex pendant necklace).",
       "extra": "Female Extra = PHOTO PHACTORY skirts (render as a bottom layer). Male Extra = PHOTO PHACTORY travel pouches (render as a held accessory, so they don't conflict with the GRAYE top)."
@@ -15,6 +15,7 @@
     {
       "id": "top",
       "label": "Top",
+      "labels": { "female": "Dresses", "male": "Top" },
       "brands": { "female": "SABRINAGOH", "male": "GRAYE" },
       "items": {
         "female": [
@@ -55,128 +56,180 @@
             "material": "knit"
           },
           {
-            "id": "albie-oversize-shirt",
-            "name": "Albie Oversize Shirt",
-            "price": 179,
-            "productUrl": "https://dors.com.sg/collections/sabrina-goh/products/sabrinagoh-albie-oversize-shirt",
-            "image": "https://dors.com.sg/cdn/shop/files/f70e293f-ae37-47e6-9270-b7cc32c5695f.png?width=600",
-            "variantId": "50165863612655",
-            "silhouette": "oversized boxy shirt, iris floral print",
-            "sleeve": "long",
-            "primaryColor": "#15151a",
-            "accentColor": "#2f6fe0",
-            "material": "Tencel blend",
-            "note": "A womenswear TOP (not a dress) from SABRINAGOH, added per request."
-          },
-          {
-            "id": "nikita-dress",
-            "name": "Nikita Dress",
-            "price": 169,
-            "productUrl": "https://dors.com.sg/collections/sabrina-goh/products/sabrinagoh-nikita-dress",
-            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/d873537f-48f1-44e9-bc2b-dacf967bb3c8.jpg?width=600",
-            "variantId": "50276170432751",
-            "silhouette": "fitted midi dress, V-neckline, tie detail",
+            "id": "sabrinagoh-ashe-dress-burgundy",
+            "name": "Ashe Dress (Burgundy)",
+            "price": 199,
+            "productUrl": "https://dors.com.sg/products/sabrinagoh-ashe-dress-burgundy",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/6fac22f2-b176-4264-94d7-32d87df60aed_8a735d44-54aa-4c7b-9f43-9d4b70800033.png?v=1790755727&width=600",
+            "variantId": "50916811243759",
+            "silhouette": "sleeveless gathered split-neck midi dress, shirred tiered waist, A-line skirt",
             "sleeve": "none",
-            "primaryColor": "#2a2a3a",
-            "material": "woven"
-          },
-          {
-            "id": "elias-pleat-top",
-            "name": "Elias Pleat Top",
-            "price": 159,
-            "productUrl": "https://dors.com.sg/collections/sabrina-goh/products/sabrinagoh-elias-pleat-top",
-            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/777b9069-9ba2-4d2a-b478-7cf1d0e7a397.jpg?width=600",
-            "variantId": "50502009716975",
-            "silhouette": "relaxed pleat-front top, boxy silhouette",
-            "sleeve": "short",
-            "primaryColor": "#f5f3ee",
-            "material": "cotton blend"
+            "primaryColor": "#6e1a2c",
+            "material": "crinkle cotton"
           }
         ],
         "male": [
           {
-            "id": "graye-wool-tee-black",
-            "name": "Ultra-Soft Wool Tee (Black)",
-            "price": 89,
-            "productUrl": "https://dors.com.sg/collections/graye/products/graye-ultra-soft-wool-tee-black",
-            "image": "https://dors.com.sg/cdn/shop/files/dfc6c37d-d5c5-4509-8141-c43d8d2c3a3e.jpg?width=600",
-            "variantId": "48704880312559",
-            "silhouette": "fitted crew-neck tee",
-            "sleeve": "short",
-            "primaryColor": "#1c1c1c",
-            "material": "merino wool blend"
-          },
-          {
-            "id": "graye-fluid-knot-shirt",
-            "name": "Fluid Knot Shirt (Black)",
-            "price": 179,
-            "productUrl": "https://dors.com.sg/collections/graye/products/graye-fluid-knot-shirt-black",
-            "image": "https://dors.com.sg/cdn/shop/files/6bc70609-8dbe-4100-999f-e93cdf426050.jpg?width=600",
-            "variantId": "48704877527279",
-            "silhouette": "relaxed boxy button shirt, concealed placket",
+            "id": "graye-asymmetrical-wrap-shirt",
+            "name": "Asymmetrical Wrap Shirt",
+            "price": 189,
+            "productUrl": "https://dors.com.sg/products/graye-asymmetrical-wrap-shirt",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/ff1c8487-590c-4a8d-ae36-64f22d2c6780.jpg?v=1779365189&width=600",
+            "variantId": "47838601674991",
+            "silhouette": "slate-blue pinstripe Tang-inspired crossover wrap shirt, side sash tie",
             "sleeve": "long",
-            "primaryColor": "#191919",
-            "material": "lyocell-linen blend"
+            "primaryColor": "#6f7d8b",
+            "material": "pinstripe linen-cotton"
           },
           {
-            "id": "graye-quarter-zip-white",
-            "name": "Quarter Zip Pullover (White)",
-            "price": 179,
-            "productUrl": "https://dors.com.sg/collections/graye/products/graye-quarter-zip-pullover-white",
-            "image": "https://dors.com.sg/cdn/shop/files/e85218fc-f7b2-485e-ac01-6f50387ec12c.jpg?width=600",
-            "variantId": "49636903289071",
-            "silhouette": "quarter-zip pullover, convertible collar",
+            "id": "graye-kimono-bomber-jacket",
+            "name": "Kimono Bomber Jacket",
+            "price": 189,
+            "productUrl": "https://dors.com.sg/products/graye-kimono-bomber-jacket",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/fff4c493-61e4-4a01-b43d-be49e67a06c4.jpg?v=1779354932&width=600",
+            "variantId": "47303897612527",
+            "silhouette": "collarless kimono wrap bomber jacket, curved split hem",
             "sleeve": "long",
-            "primaryColor": "#f0ece3",
-            "material": "cotton blend"
+            "primaryColor": "#dfd6c8",
+            "material": "lightweight nylon-cotton"
           },
           {
-            "id": "graye-cross-placket-shirt",
-            "name": "Cross Placket Shirt",
-            "price": 149,
-            "productUrl": "https://dors.com.sg/collections/graye/products/graye-cross-placket-shirt",
-            "image": "https://dors.com.sg/cdn/shop/files/96ffe313-7763-4c0c-9f55-80f8001233f0.jpg?width=600",
-            "variantId": "47838602658031",
-            "silhouette": "relaxed cross-placket shirt",
+            "id": "graye-collarless-utility-shirt",
+            "name": "Collarless Utility Shirt",
+            "price": 159,
+            "productUrl": "https://dors.com.sg/products/graye-collarless-utility-shirt",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/238b7126-b941-4db3-b51f-2ddb4ccdf33e.jpg?v=1779365213&width=600",
+            "variantId": "47838603182319",
+            "silhouette": "Mandarin collarless button-up shirt, chest flap pocket",
             "sleeve": "long",
-            "primaryColor": "#f0ece3",
-            "material": "cotton"
+            "primaryColor": "#f6f4ef",
+            "material": "organic cotton"
           },
           {
-            "id": "graye-cupro-signature-tee-blue",
-            "name": "Cupro Signature Tee (Court Blue)",
-            "price": 65,
-            "productUrl": "https://dors.com.sg/collections/graye/products/graye-cupro-signature-tee-court-blue",
-            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/4b38c62c-6e83-4edf-a56f-9e5aba5285aa.jpg?width=600",
-            "variantId": "50495651315951",
-            "silhouette": "fitted crew-neck tee, minimal cut",
+            "id": "graye-drawstring-shirt-blush",
+            "name": "Drawstring Shirt (Blush)",
+            "price": 159,
+            "productUrl": "https://dors.com.sg/products/graye-drawstring-shirt-blush",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/22662c66-c962-4a8a-aa14-c71da87dec12.jpg?v=1789999693&width=600",
+            "variantId": "50550104391919",
+            "silhouette": "relaxed short-sleeve collared shirt, contrast buttons, hem drawstring",
             "sleeve": "short",
-            "primaryColor": "#3a5a9c",
-            "material": "cupro blend"
+            "primaryColor": "#e9e2d8",
+            "material": "lyocell-cotton blend"
+          }
+        ]
+      }
+    },
+    {
+      "id": "top-3eighth",
+      "slot": "top",
+      "label": "Tops",
+      "brands": { "female": "3EIGHTH" },
+      "items": {
+        "female": [
+          {
+            "id": "3eighth-oki-scarf-collar-top-in-sakura-pink",
+            "name": "Oki Scarf Collar Top (Sakura Pink)",
+            "price": 180,
+            "productUrl": "https://dors.com.sg/products/3eighth-oki-scarf-collar-top-in-sakura-pink",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/1277d959-3cb0-4bbe-a77d-ae12a79780eb.jpg?v=1779376122&width=600",
+            "variantId": "49566878728431",
+            "silhouette": "high stand-scarf collar blouse, tailored long sleeves, curved hem",
+            "sleeve": "long",
+            "primaryColor": "#f6dce2",
+            "material": "crisp cotton poplin"
           },
           {
-            "id": "graye-paper-dry-henley-mauve",
-            "name": "Paper Dry Henley Tee (Dusty Mauve)",
-            "price": 109,
-            "productUrl": "https://dors.com.sg/collections/graye/products/graye-paper-dry-henley-tee-dusty-mauve",
-            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/0b42a145-7632-48d0-aa72-279c2e02d932.jpg?width=600",
-            "variantId": "50495652462831",
-            "silhouette": "relaxed henley tee, collarbone placket",
-            "sleeve": "short",
-            "primaryColor": "#b8a0a8",
-            "material": "PaperDry performance fabric"
+            "id": "3eighth-kagami-reversible-vest-in-dragonfruit-and-white",
+            "name": "Kagami Reversible Vest (Dragonfruit)",
+            "price": 160,
+            "productUrl": "https://dors.com.sg/products/3eighth-kagami-reversible-vest-in-dragonfruit-and-white",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/Kagamivest-Drgonfruit_white-3.jpg?v=1795742930&width=600",
+            "variantId": "51390439948527",
+            "silhouette": "asymmetric crossover V-neck sleeveless vest, contrast white pocket welt & button",
+            "sleeve": "none",
+            "primaryColor": "#e65889",
+            "accentColor": "#f7f7f5",
+            "material": "structured cotton-nylon"
           },
           {
-            "id": "graye-sculpt-wired-tee",
-            "name": "Sculpt Wired Tee",
-            "price": 129,
-            "productUrl": "https://dors.com.sg/collections/graye/products/graye-sculpt-wired-tee",
-            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/d575406b-31e2-4645-8b68-0c878f91880c.jpg?width=600",
-            "variantId": "48704880148719",
-            "silhouette": "structured crew-neck tee, wired collar",
+            "id": "3eighth-nimai-2-way-scarf-top-in-silver-satin",
+            "name": "Nimai 2-Way Scarf Top (Silver Satin)",
+            "price": 180,
+            "productUrl": "https://dors.com.sg/products/3eighth-nimai-2-way-scarf-top-in-silver-satin",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/78cce71d-7369-4e44-8ddf-f3904cfd2507.jpg?v=1779353882&width=600",
+            "variantId": "47265340195055",
+            "silhouette": "luminous silver satin short-sleeve blouse with knotted neck scarf tie",
             "sleeve": "short",
-            "primaryColor": "#1c1c1e",
-            "material": "recycled nylon blend"
+            "primaryColor": "#d8dce2",
+            "material": "liquid satin"
+          },
+          {
+            "id": "3eighth-utsuro-crop-shirt-in-pandan-green",
+            "name": "Utsuro Crop Shirt (Pandan Green)",
+            "price": 145,
+            "productUrl": "https://dors.com.sg/products/3eighth-utsuro-crop-shirt-in-pandan-green",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/37e146a0-03a1-427e-ab51-57c6a215aa9d.jpg?v=1779376088&width=600",
+            "variantId": "49566878433519",
+            "silhouette": "cropped Mandarin-collar boxy short-sleeve shirt, concealed front placket",
+            "sleeve": "short",
+            "primaryColor": "#e5ebc4",
+            "material": "crisp cotton"
+          }
+        ],
+        "male": []
+      }
+    },
+    {
+      "id": "bottom",
+      "label": "Bottom",
+      "brands": { "male": "GRAYE" },
+      "items": {
+        "female": [],
+        "male": [
+          {
+            "id": "graye-sash-wrap-trousers-black",
+            "name": "Sash Wrap Trousers (Black)",
+            "price": 189,
+            "productUrl": "https://dors.com.sg/products/graye-sash-wrap-trousers-black",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/3ef092c9-5c88-4766-9798-87e8298f5894.jpg?v=1789999240&width=600",
+            "variantId": "50495652987119",
+            "silhouette": "wide-tapered trousers with inverted-V crossover wrap panels",
+            "primaryColor": "#1b1b1e",
+            "material": "cotton-twill blend"
+          },
+          {
+            "id": "graye-sash-wrap-trousers-olive",
+            "name": "Sash Wrap Trousers (Olive)",
+            "price": 189,
+            "productUrl": "https://dors.com.sg/products/graye-sash-wrap-trousers-olive",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/ab421d14-50aa-424e-bdcc-4c8c710b8819.jpg?v=1789999216&width=600",
+            "variantId": "50495652757743",
+            "silhouette": "stone-taupe wide trousers with asymmetric folded waist wrap flaps",
+            "primaryColor": "#8f8878",
+            "material": "cotton-twill blend"
+          },
+          {
+            "id": "adjustable-pleated-trousers-2-0",
+            "name": "Adjustable Pleated Trousers 2.0",
+            "price": 165,
+            "productUrl": "https://dors.com.sg/products/adjustable-pleated-trousers-2-0",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/adjustable-pleated-trousers-20-shadowg-r-a-y-e-6580838.webp?v=1789995588&width=600",
+            "variantId": "47576807506159",
+            "silhouette": "slate-charcoal wide trousers with metal D-ring buckle & sweeping pleats",
+            "primaryColor": "#393e46",
+            "material": "structured twill"
+          },
+          {
+            "id": "graye-pleated-balloon-jogger-4-0",
+            "name": "Pleated Balloon Jogger 4.0",
+            "price": 189,
+            "productUrl": "https://dors.com.sg/products/graye-pleated-balloon-jogger-4-0",
+            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/7e41f98f-c169-44ad-97b9-5292b6ccc314.jpg?v=1790232620&width=600",
+            "variantId": "50886431572207",
+            "silhouette": "espresso-brown billowing balloon trousers with cinched drawstring cuffs",
+            "primaryColor": "#4a3a35",
+            "material": "lightweight technical cotton"
           }
         ]
       }
@@ -340,45 +393,6 @@
             "primaryColor": "#c9a24b",
             "accentColor": "#c7a9d6",
             "material": "18k gold-plated"
-          },
-          {
-            "id": "white-orchid-earrings",
-            "name": "White Orchid Earrings",
-            "price": 95,
-            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-white-orchid-earrings",
-            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/6f69f244-7daa-40b7-8634-e443d66c2d55.jpg?width=600",
-            "variantId": "50493615309039",
-            "jewelKind": "earrings",
-            "silhouette": "drop earrings, white orchid petal motif",
-            "primaryColor": "#e8e2d4",
-            "accentColor": "#c9a24b",
-            "material": "18k gold-plated"
-          },
-          {
-            "id": "fan-necklace",
-            "name": "Fan Necklace",
-            "price": 119,
-            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-fan-necklace",
-            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/47f028b1-9a1c-4fc0-8106-3c17ab9cb74a.jpg?width=600",
-            "variantId": "50269021667567",
-            "jewelKind": "necklace",
-            "silhouette": "fan-shaped pendant necklace, cobalt and gold",
-            "primaryColor": "#c9a24b",
-            "accentColor": "#3560a0",
-            "material": "18k gold-plated porcelain"
-          },
-          {
-            "id": "peranakan-tile-earrings",
-            "name": "Peranakan Tile Earrings",
-            "price": 89.9,
-            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-peranakan-tile-earrings",
-            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/f7f82e64-8465-4aad-ba78-3ddb20d0854c.jpg?width=600",
-            "variantId": "47998537662703",
-            "jewelKind": "earrings",
-            "silhouette": "stud earrings, Peranakan tile motif",
-            "primaryColor": "#2f8f5c",
-            "accentColor": "#c9a24b",
-            "material": "18k gold-plated"
           }
         ],
         "male": [
@@ -429,34 +443,8 @@
             "jewelKind": "necklace",
             "silhouette": "pendant necklace, batik leaf motif",
             "primaryColor": "#c9a24b",
-            "material": "18k gold-plated"
-          },
-          {
-            "id": "fan-necklace-male",
-            "name": "Fan Necklace",
-            "price": 119,
-            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-fan-necklace",
-            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/47f028b1-9a1c-4fc0-8106-3c17ab9cb74a.jpg?width=600",
-            "variantId": "50269021667567",
-            "jewelKind": "necklace",
-            "silhouette": "fan-shaped pendant necklace, cobalt and gold",
-            "primaryColor": "#c9a24b",
-            "accentColor": "#3560a0",
-            "material": "18k gold-plated porcelain"
-          },
-          {
-            "id": "peranakan-tile-earrings-male",
-            "name": "Peranakan Tile Earrings",
-            "price": 89.9,
-            "productUrl": "https://dors.com.sg/collections/embrace-jewellery/products/embrace-jewellery-peranakan-tile-earrings",
-            "image": "https://cdn.shopify.com/s/files/1/0725/7109/3231/files/f7f82e64-8465-4aad-ba78-3ddb20d0854c.jpg?width=600",
-            "variantId": "47998537662703",
-            "jewelKind": "earrings",
-            "silhouette": "stud earrings, Peranakan tile motif",
-            "primaryColor": "#2f8f5c",
-            "accentColor": "#c9a24b",
             "material": "18k gold-plated",
-            "note": "Confirmed-variantId item also in female set."
+            "note": "A unisex pendant — EMBRACE has only 3 clearly masculine pieces, so this rounds the male set out to 4."
           }
         ]
       }
@@ -464,6 +452,7 @@
     {
       "id": "extra",
       "label": "Extra",
+      "labels": { "female": "Skirts", "male": "Extra" },
       "brands": { "female": "PHOTO PHACTORY", "male": "PHOTO PHACTORY" },
       "items": {
         "female": [
